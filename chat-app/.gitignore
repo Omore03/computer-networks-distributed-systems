@@ -1,0 +1,12 @@
+.env
+.vscode/
+**/.DS_Store
+**/__pycache__/
+server_out
+client_*
+*_test_*
+test_*
+**/.pytest_cache/
+mysol/
+original/
+Notes.md
